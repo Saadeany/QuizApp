@@ -17,6 +17,7 @@ type Question =
       Kind: QuestionKind
       Points: int }
 
+
 /// What the user typed / picked for one question.
 type UserAnswer =
     | Selected of int
