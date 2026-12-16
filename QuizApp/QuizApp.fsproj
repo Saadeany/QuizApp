@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>QuizApp</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Models.fs" />
+    <Compile Include="QuizData.fs" />
+    <Compile Include="Scoring.fs" />
+    <Compile Include="QuizForm.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+
+</Project>
